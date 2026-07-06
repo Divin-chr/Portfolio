@@ -48,6 +48,6 @@ export const STACK: Tech[] = [
 export const PROJECTS: Project[] = [
   { no: '01', title: 'Rock Paper Scissors',    tag: 'First git project exploration', year: '2025', repo: 'https://github.com/Divin-chr/rock-paper-scisors',    image: '/projects/helix.jpg' },
   { no: '02', title: 'Citadel', tag: 'First docker CI/CD in practice',     year: '2026', repo: 'https://github.com/Divin-chr/citadel_bot--5.0', image: '/projects/nocturne.jpg' },
-  { no: '03', title: 'Writeflow', tag: 'AI project trial',       year: '2026', repo: 'https://github.com/Divin-chr/writeflow', image: '/projects/field-kit.jpg' },
+  { no: '03', title: 'Writeflow', tag: 'AI project trial',       year: '2026', repo: 'https://writeflow-ruddy.vercel.app/', image: '/projects/field-kit.jpg' },
   { no: '04', title: 'Signal',   tag: 'Quant project trial',      year: '2026', repo: 'https://github.com/Divin-chr/citadel_bot--xauusd',   image: '/projects/signal.jpg' },
 ]
