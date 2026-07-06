@@ -27,7 +27,7 @@ export function Work() {
       style={{ position: 'relative', height: '100svh', overflow: 'hidden', zIndex: 1 }}
     >
       <div style={{ position: 'absolute', top: 'var(--gutter)', left: 'var(--gutter)', zIndex: 2 }}>
-        <span className="overline">Selected Work / 2024—2025</span>
+        <span className="overline">Selected Work / 2025—2026</span>
       </div>
 
       <div
