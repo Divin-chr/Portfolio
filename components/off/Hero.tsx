@@ -7,7 +7,6 @@
  */
 
 import { HeroPortrait } from './HeroPortrait'
-import { SOCIALS } from '@/components/data'
 
 export function Hero({ subject = 'SUBJECT NAME' }: { subject?: string }) {
   return (
@@ -32,20 +31,6 @@ export function Hero({ subject = 'SUBJECT NAME' }: { subject?: string }) {
         }}
       >
         <span className="overline">{subject}</span>
-        <nav style={{ display: 'flex', gap: 'clamp(0.9rem, 2vw, 1.8rem)' }}>
-          {SOCIALS.map((s) => (
-            <a
-              key={s.label}
-              href={s.url}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="overline"
-              style={{ textDecoration: 'none', pointerEvents: 'auto' }}
-            >
-              {s.label}
-            </a>
-          ))}
-        </nav>
       </header>
 
       {/* 3D face centerpiece — fills the viewport, unobstructed */}
